@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Us or Plan a Pickup">
+    <title>Contact Us | North Star Bakery</title>
+</head>
+<body>
+    <a href="#main-content">Skip to main content</a>
+    <header>
+        <a href="index.html"><img src="media/bakery-logo_c.png" alt="North Star Bakery home" width="180"></a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content">
+        <h1>Visit Us or Plan a Pickup</h1>
+        <section aria-labelledby="location">
+            <h2 id="location">Find us in the neighborhood</h2>
+            <img src="media/bakery-storefront_c.png" alt="Bakery storefront with shelves of bread visible through the front window" loading="lazy">
+            <address>
+                North Star Bakery<br>
+                [Street address]<br>
+                [City], [State] [ZIP]<br>
+                [Bakery phone number]<br>
+                [Bakery email address]
+            </address>
+        </section>
+        <section aria-labelledby="hours">
+            <h2 id="hours">Hours of operation</h2>
+            <dl>
+                <dt>Monday</dt>
+                <dd>Closed</dd>
+                <dt>Tuesday–Saturday</dt>
+                <dd>7 a.m.–3 p.m.</dd>
+                <dt>Sunday</dt>
+                <dd>8 a.m.–noon</dd>
+            </dl>
+        </section>
+        <section aria-labelledby="request-heading">
+            <h2 id="request-heading">Inquiry and pre-order request</h2>
+            <p id="form-help">Fields marked “required” must be completed. For a pre-order, include quantities and a preferred pickup date.</p>
+            <form action="#" method="post" aria-describedby="form-help">
+                <fieldset>
+                    <legend>Your contact information</legend>
+                    <p>
+                        <label for="customer-name">Name (required)</label><br>
+                        <input type="text" id="customer-name" name="customer_name" autocomplete="name" maxlength="100" required>
+                    </p>
+                    <p>
+                        <label for="email">Email (required)</label><br>
+                        <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone (optional)</label><br>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>How can we help?</legend>
+                    <p>
+                        <label for="request-type">Request type (required)</label><br>
+                        <select id="request-type" name="request_type" required>
+                            <option value="">Choose a request type</option>
+                            <option value="inquiry">General inquiry</option>
+                            <option value="preorder">Pre-order request</option>
+                            <option value="event">Cake or event inquiry</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="pickup-date">Preferred pickup date (for pre-orders)</label><br>
+                        <input type="date" id="pickup-date" name="pickup_date">
+                    </p>
+                    <p>
+                        <label for="message">Items, quantities, or question (required)</label><br>
+                        <textarea id="message" name="message" rows="6" cols="40" minlength="10" maxlength="2000" required aria-describedby="message-help"></textarea>
+                    </p>
+                    <p id="message-help">Include preferred products and flavors. For events, tell us the occasion and expected guest count.</p>
+                    <p>
+                        <label for="allergy-notes">Allergy notes (optional)</label><br>
+                        <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40" maxlength="1000" aria-describedby="allergy-help"></textarea>
+                    </p>
+                    <p id="allergy-help">Please share any dietary restriction our team should know about.</p>
+                </fieldset>
+                <p><button type="submit">Send request</button></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 North Star Bakery</p>
+        <p><a href="contact.html">Visit us or ask about a pre-order</a>.</p>
+    </footer>
+</body>
+</html>
